@@ -4,14 +4,14 @@
 
 <div align="center">
   <img  
-  alt="Web Dashers" 
-  src="./wd_branding/wordmark/wordmark_1080.png" 
+  alt="GEOMETRY BLOXD" 
+  src="./wd_branding/wordmark/gb_logo.png" 
   />
   <p>
-  <strong>A modded Geometry Dash demo with extra features added!</strong>
+  <strong>A modded Geometry Dash demo with a Bloxd.io theme!</strong>
   </p>
   <a 
-  href="https://web-dashers.github.io/" 
+  href="https://geometrybloxd.github.io/" 
   target="_blank">
     <img 
     width="279" 
@@ -53,10 +53,10 @@
 ## What we hope to see added in the future:
 - **GDPS** - In the future we may move to a GDPS system to become more of our own community but we will also keep Official GD Servers as an option.
 
-### Come try out the WIP Web Dashers demo at:
-**[web-dashers.github.io](https://web-dashers.github.io/)**
+### Come try out the WIP Geometry Bloxd game at:
+**[geometrybloxd.github.io](https://geometrybloxd.github.io/)**
 
-<sub> Last updated: 12/3/2026
+<sub> Last updated: 12/13/2026
 
 ---
 > - <sub>Special thanks to all of the people that help the project by contributing, and Please support us by starring the repo, as it helps us out a ton!!<sub>

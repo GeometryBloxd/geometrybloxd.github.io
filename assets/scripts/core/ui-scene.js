@@ -132,10 +132,10 @@ class UIScene extends Phaser.Scene {
       {frame: "", url: "", angle: 0, row: 0, col: 2 },
       {frame: "", url: "", angle: 0, row: 0, col: 3 },
 
-      { frame: "gj_twIcon_001.png", url: "https://x.com/rohanis0000gd", angle: 0, flipX: false, row: 1, col: 0 },
-      { frame: "gj_ytIcon_001.png", url: "https://www.youtube.com/@rohanis0000gd", angle: 0, row: 1, col: 1 },
-      { frame: "gj_tiktokIcon_001.png", url: "https://www.tiktok.com/@rohanis00000", angle: 0, flipX: false, row: 1, col: 2 },
-      { frame: "gj_githubIcon_001.png", url: "https://github.com/web-dashers/web-dashers.github.io", angle: 0, row: 1, col: 3 },
+      { frame: "gj_twIcon_001.png", url: "https://x.com/", angle: 0, flipX: false, row: 1, col: 0 },
+      { frame: "gj_ytIcon_001.png", url: "https://www.youtube.com/@GoldPlayzYT", angle: 0, row: 1, col: 1 },
+      { frame: "gj_tiktokIcon_001.png", url: "https://www.tiktok.com/@", angle: 0, flipX: false, row: 1, col: 2 },
+      { frame: "gj_githubIcon_001.png", url: "https://github.com/geometrybloxd/geometrybloxd.github.io", angle: 0, row: 1, col: 3 },
 
       {frame: "", url: "", angle: 0, row: 2, col: 0 },
       {frame: "", url: "", angle: 0, row: 2, col: 1 },

@@ -289,7 +289,7 @@ class BootScene extends Phaser.Scene {
         this.load.image("game_bg_" + index, "assets/game-sprites/game-bg/game_bg_" + i + "_001-hd.png");
       }
 
-      this.load.audio("menu_music", "assets/sound/music/menuLoop.mp3");
+      this.load.audio("menu_music", "assets/sound/music/progress.mp3");
       this.load.audio("StayInsideMe", "assets/sound/music/StayInsideMe.mp3");
       this.load.audio("secretLoop", "assets/sound/music/secretLoop.mp3");
       this.load.audio("secretLoop2", "assets/sound/music/secretLoop02.mp3");

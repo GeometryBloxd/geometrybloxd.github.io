@@ -5922,19 +5922,15 @@ this._menuFsBtn = this.add.image(33, 33, "GJ_WebSheet", _0x28fa5b ? "toggleFulls
 
     const creditsEntries = [
       { text: "Made by RobTop Games", scale: 0.8, font: "goldFont" },
-      { text: "Lead Developers:", scale: 0.9, font: "bigFont" },
+      { text: "Lead Developer:", scale: 0.9, font: "bigFont" },
+      { text: "1Crafty", scale: 0.7, font: "goldFont" }
+      { text: "Web Dashers Team:", scale: 0.9, font: "bigFont" },
       { text: "breadbb, PinkDev, rohanis0000,", scale: 0.7, font: "goldFont" },
       { text: "Lasokar, and aloaf", scale: 0.7, font: "goldFont" },
-      { text: "Former Developers:", scale: 0.9, font: "bigFont" },
-      { text: "bog, AntiMatter, and arbstro", scale: 0.7, font: "goldFont" },
       { text: "Contributors:", scale: 0.9, font: "bigFont" },
       { text: "t0nchi7, Itzar, zainojdaf,", scale: 0.7, font: "goldFont" },
       { text: "Ameth7st, CoraBitz,", scale: 0.7, font: "goldFont" },
       { text: "The Altruist, and ishy", scale: 0.7, font: "goldFont" },
-      { text: "we love you cora <3", scale: 0.4, font: "bigFont" },
-      { text: "Playtesters:", scale: 0.9, font: "bigFont" },
-      { text: "Ameth7st, The Altruist,", scale: 0.7, font: "goldFont" },
-      { text: "and Piefaceluke", scale: 0.7, font: "goldFont" },
       { text: "© 2026 RobTop Games. All rights reserved.", scale: 0.4, font: "Arial", color: 0x000000 },
     ];
     let yPos = 0;

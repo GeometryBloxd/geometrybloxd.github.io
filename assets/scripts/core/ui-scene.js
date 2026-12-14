@@ -5923,7 +5923,7 @@ this._menuFsBtn = this.add.image(33, 33, "GJ_WebSheet", _0x28fa5b ? "toggleFulls
     const creditsEntries = [
       { text: "Made by RobTop Games", scale: 0.8, font: "goldFont" },
       { text: "Lead Developer:", scale: 0.9, font: "bigFont" },
-      { text: "1Crafty", scale: 0.7, font: "goldFont" }
+      { text: "1Crafty", scale: 0.7, font: "goldFont" },
       { text: "Web Dashers Team:", scale: 0.9, font: "bigFont" },
       { text: "breadbb, PinkDev, rohanis0000,", scale: 0.7, font: "goldFont" },
       { text: "Lasokar, and aloaf", scale: 0.7, font: "goldFont" },
